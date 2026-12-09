@@ -1,0 +1,11 @@
+{
+  "name": "personal-website-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A ready-made personal website. Fill in one file, pick a colour theme, deploy for free.",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node tools/preview.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
